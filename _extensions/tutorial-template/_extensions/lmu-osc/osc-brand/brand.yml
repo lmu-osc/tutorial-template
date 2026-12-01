@@ -121,7 +121,7 @@ typography:
   monospace-block:
     line-height: 1.45 # default has confusing inheritance rules, so set explicitly
   link:
-    color: info
+    color: success
     decoration: underline
     # weight:
     # background-color:
