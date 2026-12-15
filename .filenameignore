@@ -8,6 +8,8 @@ _extensions/
 assets/bootstrap-grid.min.css
 
 # Common documentation files to ignore
+AGENTS.md
+CLAUDE.md
 LICENSE-CODE.md
 LICENSE.md
 LICENSE
